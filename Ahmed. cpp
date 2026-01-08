@@ -1,0 +1,41 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int consumption;
+    int pricePerUnit;
+    int totalBill;
+
+    // Input electricity consumption
+    cout << "Enter electricity consumption (in units): ";
+    cin >> consumption;
+
+    // Determine price per unit
+    if (consumption <= 100) {
+        pricePerUnit = 250;
+    }
+    else if (consumption <= 300) {
+        pricePerUnit = 300;
+    }
+    else {
+        pricePerUnit = 350;
+    }
+
+    // Calculate total bill
+    totalBill = consumption * pricePerUnit;
+
+    // Display results
+    cout << "\nElectricity consumption: " << consumption << " units" << endl;
+    cout << "Price per unit: " << pricePerUnit << " IQD" << endl;
+    cout << "Total bill amount: " << totalBill << " IQD" << endl;
+
+    // Evaluate consumption
+    if (totalBill > 100000) {
+        cout << "High consumption – Please reduce usage" << endl;
+    }
+    else {
+        cout << "Normal consumption" << endl;
+    }
+
+    return 0;
+}
